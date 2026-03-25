@@ -1,0 +1,21 @@
+{
+  "name": "Cisco Packet Tracer",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-22.04",
+
+  "forwardPorts": [6080],
+
+  "portsAttributes": {
+    "6080": {
+      "label": "Cisco Packet Tracer (noVNC)",
+      "onAutoForward": "openBrowser"
+    }
+  },
+
+  "onCreateCommand": "bash .devcontainer/setup.sh",
+
+  "remoteUser": "vscode",
+
+  "features": {
+    "ghcr.io/devcontainers-extra/features/git-lfs:1": {}
+  }
+}
